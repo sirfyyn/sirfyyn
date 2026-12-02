@@ -25,11 +25,6 @@ DSpark draft model 41.9 (RTX PRO 4500 32 GB + Ryzen 9950X3D, 120 GB RAM, my own 
 [Zenodo](https://doi.org/10.5281/zenodo.23272400) ·
 [“Making Rhea fast” films](https://www.youtube.com/playlist?list=PLMYhpsBSEhIQ)
 
-**[FYOS — For Your Own Sake](https://github.com/sirfyyn/fyos-os)** · 0.3 · Apache-2.0
-A personal operating system in the browser: desktop shell, MCP hub and installer, with
-[an agent foundation](https://github.com/sirfyyn/fyos-agent) and plugins for mail, calendars, the home, finances
-and operations. Runs entirely on your side.
-
 **[FLE Durable](https://github.com/sirfyyn/fle-durable)** · Apache-2.0
 An always-on local agent that works from events: agenda, webhooks, one durable queue; survives restarts without
 losing or repeating anything. Runs with FLE Link or any OpenAI-compatible model.
@@ -42,7 +37,9 @@ sessions instead of depending on the automatic summary.
 
 | Model | What it is |
 |---|---|
-| [Qwen3.8-Flash-Next-FLE-GGUF](https://huggingface.co/sirfyyn/Qwen3.8-Flash-Next-FLE-GGUF) | FLE quants of a 125B MoE, smaller than Unsloth's at the same KL divergence |
+| [Kate](https://huggingface.co/sirfyyn/Kate-Qwen-27B-GGUF-SpedUp-Abliterated) | my everyday model: Qwen3.8-27B without the refusal direction, healed 4-bit quant, DSpine draft head |
+| [Rin](https://huggingface.co/sirfyyn/Rin-Deepseek-V4.1-Flash-1017-FLE-GGUF) | DeepSeek V4.1 Flash in two bits, split into a hot and a cold half, for one 32 GB GPU |
+| [Rhea](https://huggingface.co/sirfyyn/Qwen3.8-Flash-Next-FLE-GGUF) | Qwen3.8-Flash-Next on FLE: quants of a 125B MoE, smaller than Unsloth's at the same KL divergence |
 | [Qwen3.8-Flash-Next-FLE-REAP448-GGUF](https://huggingface.co/sirfyyn/Qwen3.8-Flash-Next-FLE-REAP448-GGUF) | the same with 64 of 512 experts per layer pruned by REAP |
 | [DeepSeek-V4.1-Flash-1017-DSpark-FLE-GGUF](https://huggingface.co/sirfyyn/DeepSeek-V4.1-Flash-1017-DSpark-FLE-GGUF) | the DSpark draft model for DeepSeek-V4.1-Flash on FLE (lossless at temperature 0) |
 | [Katy-27B-GGUF](https://huggingface.co/sirfyyn/Katy-27B-GGUF) | GGUF quants of Swift-1.5-Qwen3.8-27b |
@@ -52,6 +49,7 @@ sessions instead of depending on the automatic summary.
 | Project | What it is |
 |---|---|
 | [FLE Studio](https://github.com/sirfyyn/fle-studio) | the Python predecessor of FLE Link's Studio |
+| [FYOS](https://github.com/sirfyyn/fyos-os) | my personal operating system; the public distribution is archived since December 2026, FYOS is personal now |
 | [consumer-llm-patches](https://github.com/sirfyyn/consumer-llm-patches) | 11 patches from fine-tuning Gemma4 26B on a single RTX 4090, with an honest per-patch validation status |
 | [three-level-ai-development](https://github.com/sirfyyn/three-level-ai-development) | A method for building with AI: human vision, persistent architect, execution AI |
 | [snowmelting-method](https://github.com/sirfyyn/snowmelting-method) | Companion method to the above |
@@ -62,4 +60,4 @@ sessions instead of depending on the automatic summary.
 - I build with several AI coding agents in parallel; the decisions stay with me.
 - I build for myself first. Sensible issues, PRs and hints are welcome; there is no support promise.
 
-🌐 [sirfyyn.de](https://sirfyyn.de) · 🔗 [flelink.run](https://flelink.run) · 🤗 [huggingface.co/sirfyyn](https://huggingface.co/sirfyyn) · ▶️ [YouTube @sirfyyn](https://www.youtube.com/@sirfyyn)
+🌐 [sirfyyn.de](https://sirfyyn.de) · 🔗 [flelink.run](https://flelink.run) · 🤗 [huggingface.co/sirfyyn](https://huggingface.co/sirfyyn) · ▶️ [YouTube @sir_fyyn](https://www.youtube.com/@sir_fyyn)
