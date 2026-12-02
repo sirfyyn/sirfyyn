@@ -10,12 +10,12 @@ find along the way.
 
 ## Released
 
-**[FLE Link](https://github.com/sirfyyn/flelink)** · v0.1.20 · MIT · [flelink.run](https://flelink.run)
+**[FLE Link](https://github.com/sirfyyn/flelink)** · v0.1.21 · MIT · [flelink.run](https://flelink.run)
 Run local AI models with one file and one command: it checks the machine, installs the right engine, finds or
 downloads the model (every file checked by its SHA-256) and serves an OpenAI- and Anthropic-compatible API, with a
 Studio for chat, live numbers and recipes. 66 s from nothing to the first answer on Linux, 68 s on an 8 GB MacBook.
 Through FLE Link on one 32 GB GPU: DeepSeek-V4.1-Flash (232 GiB) at **37.2 tok/s** exact, 49.9 with DSpark, and Kate (27B)
-at **164.8 tok/s** (best performance measured on Linux).
+at **174.0 tok/s** on agent tasks (best performance measured on Linux).
 
 **[FLE — Fast Local Experts](https://github.com/sirfyyn/FastLocalExperts)** · v1.4.0 · MIT
 A llama.cpp fork for large Mixture-of-Experts models on one 32 GB GPU with the routed experts in host RAM: a GPU
